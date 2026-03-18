@@ -1,0 +1,12 @@
+{
+	"for_description_of_this_file_see": "https://github.com/function61/turbobob",
+	"version_major": 1,
+	"project_name": "YubiKey-Manager",
+	"meta": {
+		"description": "Container image for YubiKey-Manager - for configuring any YubiKey over all USB interfaces.",
+		"website": "https://www.yubico.com/support/download/yubikey-manager/"
+	},
+	"docker_images": [
+		{ "image": "ghcr.io/r-xs-fi/yubikey-manager", "platforms": ["linux/amd64", "linux/arm64", "linux/arm/v7", "linux/riscv64"], "tag_latest": true }
+	]
+}

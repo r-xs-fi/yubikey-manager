@@ -1,0 +1,12 @@
+{
+	"supply_chain_descriptor": "alpine-package:yubikey-manager",
+	"needs_privileged_because": "uses device like `/dev/hidraw6` which usually belongs to `root:root` and has mode `crw-------`",
+	"usage_examples": [
+		{
+			"title": "List connected YubiKeys",
+			"cmd": "list",
+			"docker_opts": ["--volume=/dev:/dev"],
+			"example_output": "YubiKey 5 Nano (5.2.4) [OTP+FIDO+CCID] Serial: 12345678"
+		}
+	]
+}
