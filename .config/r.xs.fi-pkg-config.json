@@ -7,6 +7,12 @@
 			"cmd": "list",
 			"docker_opts": ["--volume=/dev:/dev"],
 			"example_output": "YubiKey 5 Nano (5.2.4) [OTP+FIDO+CCID] Serial: 12345678"
+		},
+		{
+			"title": "Prevent Yubico OTP mistouches",
+			"cmd": "--device=12345678 otp swap",
+			"docker_opts": ["--volume=/dev:/dev"],
+			"example_output": "Swap the two slots of the YubiKey? [y/N]: "
 		}
 	]
 }

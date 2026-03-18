@@ -12,6 +12,16 @@ Outputs:
 ```console
 YubiKey 5 Nano (5.2.4) [OTP+FIDO+CCID] Serial: 12345678
 ```
+### Prevent Yubico OTP mistouches
+
+```shell
+docker run --rm -it --privileged --volume=/dev:/dev ghcr.io/r-xs-fi/yubikey-manager --device=12345678 otp swap
+```
+
+Outputs:
+```console
+Swap the two slots of the YubiKey? [y/N]: 
+```
 
 ## Supported platforms
 
